@@ -31,7 +31,8 @@
   "scripts": {
     "bench": "node bench",
     "prepack": "bundt index.mjs",
-    "test": "uvu -r esm test"
+    "pretest": "npm run prepack",
+    "test": "uvu test"
   },
   "keywords": [
     "route",
@@ -43,7 +44,6 @@
   },
   "devDependencies": {
     "bundt": "1.1.2",
-    "esm": "3.2.25",
     "uvu": "0.5.1"
   }
 }
