@@ -1,6 +1,6 @@
-import { test } from 'uvu';
-import * as assert from 'uvu/assert';
-import { Trouter } from '../';
+const { test } = require('uvu');
+const assert = require('uvu/assert');
+const { Trouter } = require('../');
 
 const hasNamedGroups = 'groups' in 'x'.match(/x/);
 
